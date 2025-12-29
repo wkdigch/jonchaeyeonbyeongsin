@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>전채연 개인전</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Noto Serif KR', serif;
+      background-color: #ffffff;
+      color: #111;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 60px;
+    }
+
+    header h1 {
+      font-size: 46px;
+      font-weight: normal;
+      margin-bottom: 14px;
+    }
+
+    header p {
+      font-size: 15px;
+      color: #777;
+      letter-spacing: 0.05em;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: 0 auto 120px;
+      padding: 0 20px;
+      font-size: 15px;
+      line-height: 2;
+      text-align: center;
+      color: #333;
+    }
+
+    .gallery {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 30px 140px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 90px;
+    }
+
+    .artwork {
+      text-align: center;
+    }
+
+    .artwork img {
+      width: 100%;
+      height: auto;
+      filter: grayscale(20%);
+      transition: all 0.5s ease;
+    }
+
+    .artwork img:hover {
+      filter: grayscale(0%);
+      transform: scale(1.03);
+    }
+
+    .artwork h2 {
+      margin-top: 20px;
+      font-size: 15px;
+      font-weight: normal;
+      letter-spacing: 0.04em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 0;
+      font-size: 12px;
+      color: #aaa;
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>전채연 개인전</h1>
+    <p>기록되지 않았어야 할 순간들</p>
+  </header>
+
+  <section class="intro">
+    이 전시는 전채연이 존재했음을 증명하기 위한 기록이다.<br>
+    명확하지 않은 움직임, 흐릿한 시선, 그리고 의도 없이 남겨진 장면들은<br>
+    모두 한때 분명히 살아 있던 순간이었다.<br><br>
+    사진 속 인물은 멈춰 있지만,<br>
+    그 순간은 아직 끝나지 않았다.
+  </section>
+
+  <section class="gallery">
+
+    <div class="artwork">
+      <img src="IMG_4641.jpeg" alt="아직 도착하지 않은 장면">
+      <h2>아직 도착하지 않은 장면</h2>
+    </div>
+
+    <div class="artwork">
+      <img src="IMG_4175.jpeg" alt="몸은 여기, 시선은 다른 곳에">
+      <h2>몸은 여기, 시선은 다른 곳에</h2>
+    </div>
+
+    <div class="artwork">
+      <img src="IMG_4099.jpeg" alt="의자에 남겨진 시간">
+      <h2>의자에 남겨진 시간</h2>
+    </div>
+
+    <div class="artwork">
+      <img src="13EC2554-8B1F-4816-A9DF-D0E40D47F47C.jpeg" alt="숨으려 했지만 기록된 얼굴">
+      <h2>숨으려 했지만 기록된 얼굴</h2>
+    </div>
+
+    <div class="artwork">
+      <img src="85419B88-F8FC-4274-B763-9B85B82CEBC4.jpeg" alt="시선이 닿기 직전의 거리">
+      <h2>시선이 닿기 직전의 거리</h2>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 JEON CHAEYEON — ALL MOMENTS WERE REAL
+  </footer>
+
+</body>
+</html>
